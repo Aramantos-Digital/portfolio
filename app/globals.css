@@ -1,0 +1,134 @@
+/* Theme override - remove this import to revert to Gold + Burgundy */
+@import './theme-electric-blue.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6, p {
+    text-wrap: balance;
+  }
+
+  ul, ol {
+    list-style-position: outside;
+    padding-left: 1.25rem;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Tell browsers this site is already dark - prevent forced dark mode from inverting colours */
+html {
+  color-scheme: dark only;
+  scroll-behavior: smooth;
+  filter: none !important;
+  forced-color-adjust: none !important;
+  -webkit-forced-color-adjust: none !important;
+}
+
+/* Reinforce dark scheme on all elements for aggressive forced-dark-mode browsers */
+:root {
+  color-scheme: dark only;
+  forced-color-adjust: none !important;
+  -webkit-forced-color-adjust: none !important;
+}
+
+/* Hide scrollbar on all elements (body, modals, scrollable containers) */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Gradient text utility - Gold to Burgundy (Gold Standard to Royal Red) */
+.gradient-text {
+  background: linear-gradient(135deg, #f8fa8b 0%, #991b1b 75%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  /* Fix for text clipping on descenders (g, p, y, etc.) */
+  padding-bottom: 0.15em;
+  line-height: 1.2;
+}
+
+/* Inverse gradient - Burgundy to Gold */
+.gradient-text-inverse {
+  background: linear-gradient(135deg, #991b1b 0%, #f8fa8b 75%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding-bottom: 0.15em;
+  line-height: 1.2;
+}
+/* Frost glass effects - four variants */
+.frost-light {
+  background: rgba(31, 41, 55, 0.50);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.frost-dark {
+  background: rgba(17, 24, 39, 0.50);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.frost-warm {
+  background: rgba(31, 41, 55, 0.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.frost-cold {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Animated gradient background */
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* Watermark background (like ProveChain) */
+.watermark-bg {
+  position: relative;
+}
+
+.watermark-bg::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url('/logo-watermark.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 80%;
+  opacity: 0.30;
+  pointer-events: none;
+  z-index: 1;
+}

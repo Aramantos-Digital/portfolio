@@ -1,0 +1,130 @@
+/**
+ * Electric Blue + Charcoal Theme Override
+ *
+ * Activated by adding data-theme="electric-blue" to <html>
+ * Remove the attribute to revert to Gold + Burgundy
+ */
+
+/* Gradient text: blue to white (contrasts against dark bg) */
+[data-theme="electric-blue"] .gradient-text {
+  background-image: linear-gradient(135deg, #22d3ee 0%, #e0f2fe 75%) !important;
+}
+
+[data-theme="electric-blue"] .gradient-text-inverse {
+  background-image: linear-gradient(135deg, #e0f2fe 0%, #22d3ee 75%) !important;
+}
+
+/* === WHITE → SKY-100 (softer) === */
+
+[data-theme="electric-blue"] .text-white { color: #E0F2FE !important; }
+[data-theme="electric-blue"] .hover\:border-white:hover { border-color: #E0F2FE !important; }
+[data-theme="electric-blue"] .bg-brand-burgundy { color: #E0F2FE !important; }
+
+/* === YELLOW → ELECTRIC BLUE === */
+
+/* text-yellow-* */
+[data-theme="electric-blue"] .text-yellow-300 { color: #7dd3fc !important; }
+[data-theme="electric-blue"] .text-yellow-400 { color: #38bdf8 !important; }
+[data-theme="electric-blue"] .text-yellow-500 { color: #0ea5e9 !important; }
+
+/* border-yellow-* */
+[data-theme="electric-blue"] .border-yellow-500 { border-color: #0ea5e9 !important; }
+[data-theme="electric-blue"] .border-yellow-500\/30 { border-color: rgb(14 165 233 / 0.3) !important; }
+[data-theme="electric-blue"] .border-yellow-700\/30 { border-color: rgb(3 105 161 / 0.3) !important; }
+[data-theme="electric-blue"] .border-yellow-800 { border-color: #075985 !important; }
+
+/* bg-yellow-* */
+[data-theme="electric-blue"] .bg-yellow-500 { background-color: #0ea5e9 !important; }
+[data-theme="electric-blue"] .bg-yellow-600 { background-color: #0284c7 !important; }
+
+/* hover states - yellow */
+[data-theme="electric-blue"] .hover\:bg-yellow-900\/20:hover { background-color: rgb(12 74 110 / 0.2) !important; }
+[data-theme="electric-blue"] .hover\:border-yellow-300:hover { border-color: #7dd3fc !important; }
+
+/* === BURGUNDY/RED → DEEP BLUE === */
+
+/* brand-burgundy → electric blue */
+[data-theme="electric-blue"] .bg-brand-burgundy { background-color: #0ea5e9 !important; }
+[data-theme="electric-blue"] .bg-brand-burgundy\/15 { background-color: rgb(14 165 233 / 0.15) !important; }
+[data-theme="electric-blue"] .text-brand-burgundy-darker { color: #0c4a6e !important; }
+[data-theme="electric-blue"] .border-brand-burgundy { border-color: #0ea5e9 !important; }
+[data-theme="electric-blue"] .border-brand-burgundy\/30 { border-color: rgb(14 165 233 / 0.3) !important; }
+
+/* hover states - burgundy/red */
+[data-theme="electric-blue"] .hover\:border-brand-burgundy\/50:hover { border-color: rgb(14 165 233 / 0.5) !important; }
+[data-theme="electric-blue"] .hover\:border-yellow-500:hover { border-color: #0ea5e9 !important; }
+[data-theme="electric-blue"] .hover\:bg-red-950\/50:hover { background-color: rgb(15 23 42 / 0.5) !important; }
+[data-theme="electric-blue"] .hover\:text-red-400:hover { color: #38bdf8 !important; }
+[data-theme="electric-blue"] .hover\:border-white:hover { border-color: #e0f2fe !important; }
+
+/* group-hover borders (product card hover) */
+[data-theme="electric-blue"] .group-hover\:border-brand-burgundy\/50 { border-color: transparent !important; }
+[data-theme="electric-blue"] .group:hover .group-hover\:border-brand-burgundy\/50 { border-color: rgb(14 165 233 / 0.5) !important; }
+
+/* group-hover glow opacity */
+[data-theme="electric-blue"] .group:hover .group-hover\:opacity-40 { opacity: 0.4 !important; }
+
+/* text-red-* */
+[data-theme="electric-blue"] .text-red-400 { color: #38bdf8 !important; }
+
+/* text-orange-* (coming soon status) */
+[data-theme="electric-blue"] .text-orange-400 { color: #38bdf8 !important; }
+
+/* bg-red-* */
+[data-theme="electric-blue"] .bg-red-900 { background-color: #0c4a6e !important; }
+[data-theme="electric-blue"] .bg-red-700 { background-color: #0369a1 !important; }
+
+/* === GRADIENT BACKGROUNDS === */
+
+[data-theme="electric-blue"] .bg-gradient-provechain {
+  background-image: linear-gradient(135deg, #22d3ee 0%, #1e40af 75%) !important;
+}
+
+[data-theme="electric-blue"] .bg-gradient-signaseal {
+  background-image: linear-gradient(135deg, #22d3ee 0%, #1e40af 75%) !important;
+}
+
+/* Visit buttons: electric blue bg, sky text — inverts on hover */
+[data-theme="electric-blue"] .bg-gradient-btn-fire {
+  background-image: none !important;
+  background-color: #0ea5e9 !important;
+  transition: all 0.2s ease !important;
+}
+
+[data-theme="electric-blue"] .bg-gradient-btn-fire.text-yellow-300 {
+  color: #E0F2FE !important;
+}
+
+[data-theme="electric-blue"] .bg-gradient-btn-fire:hover {
+  background-color: #E0F2FE !important;
+  color: #0ea5e9 !important;
+}
+
+[data-theme="electric-blue"] .bg-gradient-btn-fire.hover\:border-yellow-300:hover {
+  border-color: #0ea5e9 !important;
+}
+
+[data-theme="electric-blue"] .bg-gradient-btn-yellow {
+  background-image: linear-gradient(to right, #0369a1 0%, #0ea5e9 100%) !important;
+}
+
+/* === SUBTLE BACKGROUND GRADIENT === */
+
+[data-theme="electric-blue"] .from-yellow-600\/10 { --tw-gradient-from: rgb(14 165 233 / 0.10) !important; }
+[data-theme="electric-blue"] .to-red-900\/15 { --tw-gradient-to: rgb(30 58 138 / 0.15) !important; }
+
+/* === WATERMARK === */
+
+[data-theme="electric-blue"] .watermark-bg::before {
+  filter: hue-rotate(180deg) saturate(0.6) brightness(1.2) !important;
+}
+
+/* === BRAND LOGO === */
+
+[data-theme="electric-blue"] .brand-logo {
+  background-color: #e0f2fe !important;
+}
+
+[data-theme="electric-blue"] .brand-logo img {
+  filter: hue-rotate(180deg) saturate(0.8) brightness(1.1) !important;
+}
